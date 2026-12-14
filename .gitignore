@@ -1,0 +1,6 @@
+target/
+.idea/
+*.iml
+*.apk
+*.jks
+*.keystore
